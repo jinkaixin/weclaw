@@ -1,5 +1,6 @@
 # Binary
 weclaw
+weclaw_*
 
 # Air hot reload
 tmp/
